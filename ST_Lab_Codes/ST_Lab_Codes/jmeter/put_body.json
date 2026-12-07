@@ -1,0 +1,9 @@
+{
+  "name": "Updated machine",
+  "data": {
+    "Brand": "HP",
+    "Model": "Pavilion",
+    "CPU": "Intel i6",
+    "Price": 60000
+  }
+}

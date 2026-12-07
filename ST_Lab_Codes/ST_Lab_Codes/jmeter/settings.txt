@@ -1,0 +1,11 @@
+Thread Group: Threads 1, Ramp-up 1, Loop Count 1
+HTTP Header Manager: Content-Type = application/json
+Server: api.restful-api.dev  (Protocol: https)
+
+1. POST   /objects            body = post_body.json
+   JSON Extractor: Variable objId, JSON Path $.id, Default NOTFOUND
+2. GET    /objects/${objId}   expect 200
+3. PUT    /objects/${objId}   body = put_body.json, expect 200
+4. DELETE /objects/${objId}   expect 200 (deleted message)
+5. GET    /objects/${objId}   Response Assertion: Response Code equals 404
+Listener: View Results Tree

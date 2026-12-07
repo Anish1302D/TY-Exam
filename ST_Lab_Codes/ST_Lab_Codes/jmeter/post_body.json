@@ -1,0 +1,9 @@
+{
+  "name": "My Test Object",
+  "data": {
+    "Brand": "HP",
+    "Model": "Pavilion",
+    "CPU": "Intel i5",
+    "Price": 10000
+  }
+}
